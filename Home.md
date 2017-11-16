@@ -4,3 +4,11 @@ Welcome to the Bandori Database. Everything about the game バンドリ！ ガ�
 * [Bandori Database](https://bangdream.ga/)
 * [API Main Page](https://api.bangdream.ga/docs)
 * [Blog](https://dnaroma.site/)
+
+***
+
+バンドリ！ ガールズバンドパーティ！ has region-specific game servers. To access data and localization from each region you can use the link below:
+`http://api.bangdream.ga/v1/<server>`
+
+* `jp` - For Japanese Servers
+* `tw` - For Taiwanese Servers
