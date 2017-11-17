@@ -1,5 +1,4 @@
-## Music Endpoint
-Accessed with `/music`
+All of the songs available in the game.
 
 **Property Name**|**Key Type**|**Example**
 :-----:|:-----:|:-----:
