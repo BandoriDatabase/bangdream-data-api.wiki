@@ -7,3 +7,14 @@ Welcome to the Bandori Database Wiki. Everything about the game [バンドリ！
 
 ## Technical Notes
 Everything is returned as **JSON Objects** used to easily parse and be used in your own tools and services using any programming language or libraries. Do note that every field is not the same and might return as **null**.
+
+## Endpoints
+* Cards
+* Characters
+* Events
+* Event Rankings
+* Gachas
+* Music
+* Loading Screen Komas
+* Skills
+* Stamps
