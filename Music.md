@@ -10,5 +10,5 @@ bandId|Integer|1
 tag|String|"anime"
 bandName|String|"Poppin'Party"
 
-## Notes
+#### Notes
 * `tag` can be either `"anime"` (Cover) or `"normal"` (Original)
