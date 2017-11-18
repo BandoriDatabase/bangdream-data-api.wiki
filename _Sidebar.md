@@ -1,14 +1,14 @@
 # Main Page
-* Home
+* [[Home]]
 
 # Documentation
-* Servers
-* Cards
-* Characters
+* [[Server]]
+* Card
+* Character
 * Degrees
-* Events
-* Gachas
-* Musics
-* Loading Screen Komas
-* Skills
-* Stamps
+* [[Event]]
+* Gacha
+* [[Music]]
+* Loading Screen Koma
+* Skill
+* Stamp
